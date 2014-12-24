@@ -1,0 +1,1 @@
+Library hours are imported from an external Google Spreadsheet, and loaded asynchronously on the relevant pages via data attributes and a small Tabletop implementation. This page describes how this system operates.
