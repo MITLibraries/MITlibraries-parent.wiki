@@ -4,7 +4,7 @@ Library hours are imported from an external Google Spreadsheet, and loaded async
 
 *Google Spreadsheets*
 Those who maintain the library hours information use a Google Spreadsheet. (I'm not sure who needs this URL?)
-
+`foo`
 *Harvester*
 Because of latency and caching issues with Google Spreadsheets, we have a separate harvester that pulls the Google Spreadsheet and stores its contents locally on the webserver. That harvester has its own GitHub repository at https://github.com/szendeh/libhours-buildjson . This harvester is run as needed after the spreadsheet is updated, and stores its output at /app/libhours-buildjson on the production webserver.
 
