@@ -39,16 +39,18 @@ This step takes the source stylesheets and compiles them into three master files
 * get-it.css
 * hours.css
 
-| global.css | get-it.css | hours.css |
-|------------|------------|-----------|
-| modules/all | 
-| main |
-| responsive |
-| ../libs/fontawesome/css/font-awesome |
-| ../libs/fontawesome-MITLibraries/style |
-| partials/base |
-| libs/base |
-
+| Page | global.css | get-it.css | hours.css |
+|------|------------|------------|-----------|
+| modules/all | Yes | - | Yes |
+| main | Yes
+| responsive | Yes
+| ../libs/fontawesome/css/font-awesome | Yes
+| ../libs/fontawesome-MITLibraries/style | Yes
+| partials/base | Yes
+| libs/base | Yes
+| libs/datepicker | - | - | Yes |
+| partials/pages/get-it | - | Yes
+| partials/pages/hours | - | - | Yes |
 (need a table showing what maps into these files)
 
 `tasks/options/autoprefixer.js`
