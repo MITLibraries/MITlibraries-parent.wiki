@@ -1,0 +1,1 @@
+This page describes the Grunt build process for assembling the production CSS and JS files.
