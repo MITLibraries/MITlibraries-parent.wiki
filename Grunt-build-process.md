@@ -9,3 +9,42 @@ The grunt process is controlled through `Gruntfile.js` - which can be found in t
 Grunt is, like many modern tools, modular in nature. The modules used by our configuration are listed in the `package.json` file, which is located in the theme's root directory.
 
 As mentioned in the first paragraph above, each of the specific steps taken by Grunt is configured via a file in the `tasks/options` directory. There are currently five tasks, two for javascript and three for stylesheets.
+
+### Javascript tasks
+
+`tasks/options/concat.js`
+
+This step combines a number of different smaller javascript files into six master files, which are built in the `js/build` directory:
+
+* production.js
+* home.js
+* hours.js
+* search.js
+* map.js
+* term-hours.js (Please note that this is no longer needed) 
+
+(need to add table of source files and mappings to the six master files)
+
+`tasks/options/uglify.js`
+
+This step takes the six assembled files from the step above, and minifies each - substituting shorter variable names, eliminating comments and unneeded whitespace. 
+
+### Stylesheet tasks
+
+`tasks/options/sass.js`
+
+This step takes the source stylesheets and compiles them into three master files, in the `css/build` directory:
+
+* global.css
+* get-it.css
+* hours.css
+
+(need a table showing what maps into these files)
+
+`tasks/options/autoprefixer.js`
+
+This step takes the three master files and generated needed styles using browser-specific prefixes for the last 10 versions of the major browsers. The new prefixed files are stored in `css/build/prefixed`.
+
+`tasks/options/cssmin.js`
+
+This step takes the three prefixed files and minifies them, collapsing whitespace and making them as small as possible. The resulting files are stored in `css/build/minified`
