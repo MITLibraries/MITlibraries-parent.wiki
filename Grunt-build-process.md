@@ -4,8 +4,8 @@ This theme uses the [Grunt](http://gruntjs.com/) task runner to assemble the nee
 
 ## Key files
 
-The grunt process is controlled through 'Gruntfile.js' - which can be found in the theme's root directory. This file describes the general steps that Grunt performs. Additional configurations can be found in the tasks/options directory.
+The grunt process is controlled through `Gruntfile.js` - which can be found in the theme's root directory. This file describes the general steps that Grunt performs. Additional configurations can be found in the tasks/options directory.
 
-Grunt is, like many modern tools, modular in nature. The modules used by our configuration are listed in the 'package.json' file, which is located in the theme's root directory.
+Grunt is, like many modern tools, modular in nature. The modules used by our configuration are listed in the `package.json` file, which is located in the theme's root directory.
 
-As mentioned in the first paragraph above, each of the specific steps taken by Grunt is configured via a file in the 'tasks/options' directory. There are currently five tasks, two for javascript and three for stylesheets.
+As mentioned in the first paragraph above, each of the specific steps taken by Grunt is configured via a file in the `tasks/options` directory. There are currently five tasks, two for javascript and three for stylesheets.
