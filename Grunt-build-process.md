@@ -39,6 +39,16 @@ This step takes the source stylesheets and compiles them into three master files
 * get-it.css
 * hours.css
 
+| global.css | get-it.css | hours.css |
+|------------|------------|-----------|
+| modules/all | 
+| main |
+| responsive |
+| ../libs/fontawesome/css/font-awesome |
+| ../libs/fontawesome-MITLibraries/style |
+| partials/base |
+| libs/base |
+
 (need a table showing what maps into these files)
 
 `tasks/options/autoprefixer.js`
