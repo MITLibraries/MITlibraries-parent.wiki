@@ -14,10 +14,12 @@ The two news items on the front page the site (http://libraries.mit.edu) are bui
 This step attempts to determine whether two situations are true:
 * Are there only two eligible items? If so, follow option `2A` below.
 * Is there only one "news" item? If so, follow option `2B` below.
+
 If neither of the above condition exists, then randomly choose either `2B` or `2C`
 
 ### 2) Build and run quer(ies)
 The queries to pull news items fall into one of three catgories:
+
 `2A` - Display two items
 This is used when there are only two eligible stories, so the query is very simple - just grab two items.
 
