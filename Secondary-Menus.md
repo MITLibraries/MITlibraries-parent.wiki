@@ -10,7 +10,11 @@ But what happens if certain sections or pages require their own, unique menus to
 
 Section (**C**) in the screenshot above highlights a group of pages - sections - within the main site that each require their own menu to be used in the **Secondary Menu** location.
 
-The screenshot below 2 such sections within the site, pages that belong to Barker Library and pages that below to the Lewis Music Library. Each has a secondary menu (**C**) and notice how both menus are different.
+The screenshot below shows 2 such sections within the site, pages that belong to Barker Library and pages that belong to the Lewis Music Library. Each has a secondary menu (**C**) and notice how both menus are different.
 
 ![Baker and Lewis Sections](https://snag.gy/d503cV.jpg)
+
+How is this accomplished? It is the goal of this page to explain.
+
+
 
