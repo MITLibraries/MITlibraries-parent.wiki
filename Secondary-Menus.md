@@ -1,7 +1,15 @@
-Typically, WordPress only allows 1 menu per _theme location_. What does that mean and why is it relevant?
+The Parent theme supports 3 locations for its menus: **Primary Menu**, **Footer Menu** and **Secondary Menu**.    
+
+Typically, WordPress allows 1 menu per theme location so that you will see the same 'main' menu in the Primary Location and the same Footer Menu on each page you visit.
 
 If you look at the screenshot of our homepage below, please notice 2 sections: (**A**) represents the **Primary Menu** and (**B**) represents the **Footer Menu**. 
 
 ![Homepage Menu Sections](https://snag.gy/6oj3AN.jpg)
 
-As referred to above, 
+But what happens if certain sections or pages require their own, unique menus to occupy that space, how do you switch out one menu for another in a theme location that normally allows for a single menu to exist?
+
+Section (**C**) in the screenshot above highlights a group of pages - sections - within the main site that each require their own menu to be used in the **Secondary Menu** location.
+
+
+
+In our theme 
