@@ -26,3 +26,9 @@ Secondly, in **Box B**, the **Enable Menu Replacement** box must be checked, aft
 
 ![DuoGeek Menu Manager](https://snag.gy/c416F8.jpg)
 
+As seen in the screenshot above, we must enter the new menu name and a 'description.'
+
+After clicking Save Location, we move on to **Appearance/Menu** in **Box D** above.
+
+![Menu](https://snag.gy/lZkR38.jpg)
+
