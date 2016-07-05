@@ -18,6 +18,8 @@ To understand the setup of a unique secondary menu, let's login and look at what
 
 If you were to Edit the Barker page above, you would see some variation of the screenshot below (note: your WP Admin page might look different but all Meta Boxes are drag-and-droppable and can form any configuration you please.) 5 sections will be involved in the process of setting up a **secondary menu**, **A** - **E**.
 
+![Barker WP-Admin](https://snag.gy/qQksMJ.jpg)
+
 Firstly, in **Box A**, the Default Template must be selected.
 
 Secondly, 
