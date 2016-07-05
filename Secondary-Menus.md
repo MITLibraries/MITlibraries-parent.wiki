@@ -20,7 +20,7 @@ To understand the setup of a unique secondary menu, let's login and look at what
 
 If you were to Edit the Barker page above, you would see some variation of the screenshot below (note: your WP Admin page might look different but all Meta Boxes are drag-and-droppable and can form any configuration you please.) 5 sections will be involved in the process of setting up a **secondary menu**, **A** - **E**.
 
-![Barker WP-Admin](https://snag.gy/YeP9lf.jpg)
+![Barker WP-Admin](https://snag.gy/5dDwOM.jpg)
 _SCREENSHOT C_
 
 Firstly, in **Box A**, the Default Template must be selected.
@@ -37,5 +37,7 @@ After clicking Save Location, we move on to **Appearance/Menus** in **Box D** of
 ![Menu](https://snag.gy/lZkR38.jpg)
 _SCREENSHOT E_
 
-By creating the **Barker Menu** in the **DuoGeek Menu Manager** in the previous step, that menu now populates the dropdown in Step (**A**), which we now select. Step (**B**) involves standard menu creation whereby we add pages, posts, custom-links, etc., (in this case, it would just be pages) to the menu we are creating. And Step (**C**) we would just make sure the proper menu is selected, in this case, **Barker Menu**.
+By creating the **Barker Menu** in the **DuoGeek Menu Manager**, in the previous step, that menu now populates the dropdown in Step (**A**), which we now select. Step (**B**) involves standard menu creation whereby we add pages, posts, custom-links, etc., (in this case, it would just be pages) to the menu we are creating. And Step (**C**) we would just make sure the proper menu is selected, in this case, **Barker Menu**.
+
+When we return to _SCREENSHOT C_, we move to the 2 dropdowns in Box (**B**), and select **Secondary Menu**, in the top dropdown, the **Select replaced menu** dropdown. In the bottom dropdown, **Select new menu**, we choose **Barker Menu**. 
 
