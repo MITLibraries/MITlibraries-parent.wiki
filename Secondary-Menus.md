@@ -18,8 +18,10 @@ To understand the setup of a unique secondary menu, let's login and look at what
 
 If you were to Edit the Barker page above, you would see some variation of the screenshot below (note: your WP Admin page might look different but all Meta Boxes are drag-and-droppable and can form any configuration you please.) 5 sections will be involved in the process of setting up a **secondary menu**, **A** - **E**.
 
-![Barker WP-Admin](https://snag.gy/qQksMJ.jpg)
+![Barker WP-Admin](https://snag.gy/YeP9lf.jpg)
 
 Firstly, in **Box A**, the Default Template must be selected.
 
-Secondly, 
+Secondly, in **Box B**, the **Enable Menu Replacement** box must be checked, after which **Box C**, **DuoGeek** must be selected.
+
+![DuoGeek Menu Manager](https://snag.gy/c416F8.jpg)
