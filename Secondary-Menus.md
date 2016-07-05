@@ -14,7 +14,10 @@ The screenshot below shows 2 such sections within the site, pages that belong to
 
 ![Baker and Lewis Sections](https://snag.gy/d503cV.jpg)
 
-How is this accomplished? It is the goal of this page to explain.
+To understand the setup of a unique secondary menu, let's login and look at what needs to happen on the backend.
 
+If you were to Edit the Barker page above, you would see some variation of the screenshot below (note: your WP Admin page might look different but all Meta Boxes are drag-and-droppable and can form any configuration you please.) 5 sections will be involved in the process of setting up a **secondary menu**, **A** - **E**.
 
+Firstly, in **Box A**, the Default Template must be selected.
 
+Secondly, 
