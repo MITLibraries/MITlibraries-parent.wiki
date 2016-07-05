@@ -39,5 +39,7 @@ _SCREENSHOT E_
 
 By creating the **Barker Menu** in the **DuoGeek Menu Manager**, in the previous step, that menu now populates the dropdown in Step (**A**), which we now select. Step (**B**) involves standard menu creation whereby we add pages, posts, custom-links, etc., (in this case, it would just be pages) to the menu we are creating. And Step (**C**) we would just make sure the proper menu is selected, in this case, **Barker Menu**.
 
-When we return to _SCREENSHOT C_, we move to the 2 dropdowns in Box (**B**), and select **Secondary Menu**, in the top dropdown, the **Select replaced menu** dropdown. In the bottom dropdown, **Select new menu**, we choose **Barker Menu**. 
+When we return to _SCREENSHOT C_, we move to the 2 dropdowns in Box (**B1**), and select **Secondary Menu**, in the top dropdown. In the bottom dropdown, **Select new menu**, we choose **Barker Menu**. 
+
+The final step, in box (**E**), requires us to check the top box titled "This page has a Secondary Menu."
 
