@@ -28,7 +28,9 @@ Secondly, in **Box B**, the **Enable Menu Replacement** box must be checked, aft
 
 As seen in the screenshot above, we must enter the new menu name and a 'description.'
 
-After clicking Save Location, we move on to **Appearance/Menu** in **Box D** above.
+After clicking Save Location, we move on to **Appearance/Menus** in **Box D** above.
 
 ![Menu](https://snag.gy/lZkR38.jpg)
+
+By creating the **Barker Menu** in the **DuoGeek Menu Manager** in the previous step, that menu now populates the dropdown in Step (**A**), which we now select. Step (**B**) involves standard menu creation whereby we add pages, posts, custom-links, etc., (in this case, it would just be pages) to the menu we are creating. And Step (**C**) we would just make sure the proper menu is selected, in this case, **Barker Menu**.
 
