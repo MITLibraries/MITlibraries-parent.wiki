@@ -25,3 +25,4 @@ Firstly, in **Box A**, the Default Template must be selected.
 Secondly, in **Box B**, the **Enable Menu Replacement** box must be checked, after which **Box C**, **DuoGeek** must be selected.
 
 ![DuoGeek Menu Manager](https://snag.gy/c416F8.jpg)
+
