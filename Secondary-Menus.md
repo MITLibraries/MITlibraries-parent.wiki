@@ -32,7 +32,7 @@ _SCREENSHOT D_
 
 As seen in the screenshot above, we must enter the new menu name and a 'description.'
 
-After clicking Save Location, we move on to **Appearance/Menus** in **Box D** of _SCREENSHOT B_ above.
+After clicking Save Location, we move on to **Appearance/Menus** in **Box D** of _SCREENSHOT C_ above.
 
 ![Menu](https://snag.gy/lZkR38.jpg)
 _SCREENSHOT E_
