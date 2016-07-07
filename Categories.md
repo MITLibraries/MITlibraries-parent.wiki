@@ -3,3 +3,5 @@ In the interest of template consolidation - and menu replacement - within the Pa
 ![Categories Metabox](https://snag.gy/VepiHy.jpg)
 
 ![SFX Page](https://snag.gy/ZvM7LB.jpg)
+
+For information about [Secondary Menus](/wiki/Secondary-Menus)...
