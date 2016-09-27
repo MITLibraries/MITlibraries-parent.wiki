@@ -1,1 +1,1 @@
-This page describes the Search interface of the Parent theme.
+The Parent theme provides a search interface for patrons to begin using a variety of library discovery systems. This UI is provided on two pages currently: the Home page and the Search page.
