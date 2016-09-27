@@ -1,0 +1,1 @@
+This page describes the Search interface of the Parent theme.
