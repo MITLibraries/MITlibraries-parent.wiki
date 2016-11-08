@@ -11,6 +11,6 @@ The theme makes use of a handful of external projects. Generally speaking, these
 ## Features
 
 * Allows for the [flexible display of library hours](https://github.com/mitlibraries-ux/MITlibraries-parent/wiki/Hours-system) throughout the site, harvested from a Google Spreadsheet.
-* Displays site-wide alerts as needed for events such as library closings or other "alert/emergency" use cases.
+* Displays site-wide alerts, as well as location-specific alerts, as needed for events such as library closings or other "alert/emergency" use cases.
 * Contains a search interface on the home page that directs patrons to multiple enterprise systems (internally, we allow patrons to search our Aleph ILS system, EBSCO Discovery System, WorldCat, and a handful of other targets).
 * Links to featured staff profiles and library guides on the front page.
