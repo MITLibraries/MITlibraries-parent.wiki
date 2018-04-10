@@ -6,10 +6,10 @@ Library hours are imported from an external Google Spreadsheet, and loaded async
 Those who maintain the library hours information use a Google Spreadsheet. (I'm not sure who needs this URL?)
 
 *Harvester*
-Because of latency and caching issues with Google Spreadsheets, we have a separate harvester that pulls the Google Spreadsheet and stores its contents locally on the webserver. That harvester has its own GitHub repository at https://github.com/szendeh/libhours-buildjson . This harvester is run as needed after the spreadsheet is updated, and stores its output at /app/libhours-buildjson on the production webserver.
+Because of latency and caching issues with Google Spreadsheets, we have a separate harvester that pulls the Google Spreadsheet and stores its contents locally on the webserver. That harvester has its own GitHub repository at https://github.com/mitlibraries/libhours-buildjson . This harvester is run as needed after the spreadsheet is updated, and stores its output at /app/libhours-buildjson on the relevant webserver.
 
 *Loader*
-The harvested cache is loaded into WordPress via a second external app, which makes use of Tabletop, Moment and Underscore. This loader also has its own GitHub repository, located at https://github.com/szendeh/libhours-buildjson.
+The harvested cache is loaded into WordPress via a second external app, which makes use of Tabletop, Moment and Underscore. This loader also has its own GitHub repository, located at https://github.com/szendeh/libhours. This proof-of-concept has been integrated into this WordPress theme, however.
 
 *Integration*
 Calling the loader is a matter of issuing the call to Tabletop, in the format of:
@@ -52,3 +52,6 @@ http://libraries.mit.edu/study/
 
 Library locations that have study spaces are aggregated on the study spaces page, which displays today's hours for that set of locations.
 
+**Non-technical documentation**
+
+The information on this page has been written for technical audiences. An overview of the process that is less technical in nature can be found at https://wikis.mit.edu/confluence/display/UXWS/Hours
